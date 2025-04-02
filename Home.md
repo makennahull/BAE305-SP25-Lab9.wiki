@@ -3,7 +3,7 @@
 * By: Makenna Hull and Kynady Thomas
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
+For this lab, we modified the code from lab 6 to set up a PID feedback controller. This control system keeps the robot a specified distance away from the wall. The ultrasonic distance module is the sensor in this setup, and the two motors used in the car are the actuators. 
 
 # Materials
 - Computer running Arduino IDE 
