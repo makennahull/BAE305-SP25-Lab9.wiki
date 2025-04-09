@@ -1,6 +1,7 @@
 # Laboratory Report for Lab 9 of BAE305 Spring 2024
 # Lab 9 –Take Control: The PID Feedback Controller
 * By: Makenna Hull and Kynady Thomas
+* Date Submitted: April 9th, 2025
 
 # Summary
 For this lab, we modified the code from lab 6 to set up a PID feedback controller. This control system keeps the robot a specified distance away from the wall. The ultrasonic distance module is the sensor in this setup, and the two motors used in the car are the actuators. 
@@ -37,10 +38,7 @@ Or perhaps a nicer smaller, centered image like this (using html):
 
 
 # Test Equipment
-1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+*Clipboard
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
@@ -92,15 +90,9 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
-
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+To set up the PID, we ran into some issues. We did not initially set Kp, Ki, and Kd to set values. This causes our output function to be incorrectly stuck at zero. 
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we took the code from lab 6 and altered it to allow for 
+In summary, we took the code from lab 6 and altered it to allow for the car to move until it reaches a set distance from the wall. Setting up the wall follower for the robot navigation was finniky, requiring quite a bit of debugging. 
