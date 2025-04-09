@@ -90,9 +90,8 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-To set up the PID, we ran into some issues. We did not initially set Kp, Ki, and Kd to set values. This causes our output function to be incorrectly stuck at zero. 
+For this lab, we kept our previous robot intact, which made for a relatively easy setup of the circuit. To set up the PID, as stated in part 1, we ran into some issues. We did not initially have Kp, Ki, and Kd to set values. This caused our output function to be incorrectly stuck at zero. We also had the output, measurement, and setpoint appearing on different lines, making the information difficult to read. After multiple trials and some help from Dr. Jarro, we were able to fix that output as well. In Part 2, we had to write a function to indicate the robot to move forward or backward depending on the distance that was measured. We originally had our Kp value too high, and the speed of our motors was high as well. This made it difficult to get the car to move accurately. Once we set the Kp, Ki, and Kd values to be more reasonable, this system worked better. In the end, it was not totally right, as the speed of the car would decrease to where the wheels were barely moving, making it difficult for the car to maintain the desired distance. We were unable to work on part 3 in this lab. 
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we took the code from lab 6 and altered it to allow for the car to move until it reaches a set distance from the wall. Setting up the wall follower for the robot navigation was finniky, requiring quite a bit of debugging. 
+In summary, we took the code from lab 6 and altered it to allow for the car to move until it reaches a set distance from the wall. Setting up the function that indicated for the robot to move forward or backward was finniky, requiring quite a bit of debugging. The initial setup of the PID was time-consuming as well. In the end, we did not have enough time to work on Part 3- Wall follower for this lab. 
